@@ -1,4 +1,6 @@
-# Automated-Student-Attendance-and-Classroom-Surveillance-Using-Computer-Vision
+## VISTA
+
+## VISTA - Vision-based Intelligent Student Tracking & Attendance
 
 ## Project Description
 
@@ -49,6 +51,7 @@ The system can continuously monitor classroom activities such as student presenc
 * Secure database storage
 
 ---
+
 
 ## Expected Outcome
 

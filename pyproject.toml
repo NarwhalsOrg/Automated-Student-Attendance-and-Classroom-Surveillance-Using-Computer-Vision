@@ -1,0 +1,12 @@
+[project]
+name = "automated-student-attendance-and-classroom-surveillance-using-computer-vision"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "easyocr>=1.7.2",
+    "fastapi[standard]>=0.140.0",
+    "numpy>=2.5.1",
+    "opencv-python-headless>=5.0.0.93",
+]
