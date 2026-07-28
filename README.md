@@ -52,6 +52,46 @@ The system can continuously monitor classroom activities such as student presenc
 
 ---
 
+## How To Run
+
+1. **Clone the repo**
+
+```Shell
+git clone https://github.com/NarwhalsOrg/VISTA.git
+```
+
+2. Install the packages
+
+```
+uv sync
+```
+
+If you not installed the uv install from [UV installation Page](https://docs.astral.sh/uv/getting-started/installation/).
+
+3. For running the app
+
+```
+uv run fastapi dev
+```
+
+4. Want to run with docker
+
+```
+docker compose up --build
+```
+
+5. Before pushing to the repo check formate and error
+
+```
+uv run ruff format .
+uv tool run ruff check .
+```
+
+6. Try auto fix if there is any problem
+
+```
+uv tool run ruff check . --fix
+```
 
 ## Expected Outcome
 

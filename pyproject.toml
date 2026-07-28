@@ -10,3 +10,12 @@ dependencies = [
     "numpy>=2.5.1",
     "opencv-python-headless>=5.0.0.93",
 ]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.16.0",
+]
+[tool.ruff.lint]
+ignore = [
+    "B008",
+]

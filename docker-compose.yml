@@ -1,0 +1,11 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: vista-api
+    ports:
+      - "8000:80"
+    environment:
+      PYTHONUNBUFFERED: "1"
+    restart: unless-stopped
