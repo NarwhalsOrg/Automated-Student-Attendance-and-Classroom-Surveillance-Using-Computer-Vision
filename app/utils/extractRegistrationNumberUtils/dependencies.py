@@ -1,5 +1,4 @@
 import re
-
 import cv2
 import easyocr
 import numpy as np
@@ -7,7 +6,7 @@ import numpy as np
 reader = easyocr.Reader(["en"], gpu=False)
 
 
-def extract_registration_number(image_bytes: bytes):
+def extract_registration_number(image_bytes: bytes) -> str:
 
     # Convert image bytes into NumPy array
     image_array = np.frombuffer(image_bytes, np.uint8)
@@ -46,3 +45,4 @@ def extract_registration_number(image_bytes: bytes):
             )
 
     return detected_text
+
