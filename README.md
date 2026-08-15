@@ -31,8 +31,8 @@ The system can continuously monitor classroom activities such as student presenc
 * **Arduino IDE** – Programming the camera module
 * **ESP32-CAM / Arduino Camera Module** – Live video streaming
 * **RFID (MFRC522)** – Student identification and attendance
-* **MySQL/Firebase/MongoDB** – Attendance database
-* **Flask/FastAPI/Node.js** – Backend API
+* **PostgreSQL** – Attendance database
+* **FastAPI** – Backend API
 * **HTML, CSS, JavaScript** – Web dashboard
 
 ---
